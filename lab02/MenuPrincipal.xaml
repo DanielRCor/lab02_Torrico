@@ -1,0 +1,212 @@
+﻿<Window x:Class="SistemaTransporte.MenuPrincipal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Sistema de Transporte - Menú Principal" 
+        Height="600" Width="800"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized">
+
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#FFF0F0F0" Offset="0"/>
+                <GradientStop Color="#FFDDDDDD" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#FF2E5BBA" Padding="20">
+            <Grid>
+                <TextBlock Text="SISTEMA DE GESTIÓN DE TRANSPORTE" 
+                          FontSize="24" 
+                          FontWeight="Bold" 
+                          Foreground="White"
+                          VerticalAlignment="Center"/>
+
+                <Button x:Name="btnSalir"
+                       Content="SALIR"
+                       HorizontalAlignment="Right"
+                       VerticalAlignment="Center"
+                       Width="80"
+                       Height="35"
+                       Background="#FFE74C3C"
+                       Foreground="White"
+                       BorderThickness="0"
+                       FontWeight="Bold"
+                       Click="btnSalir_Click"
+                       Cursor="Hand"/>
+            </Grid>
+        </Border>
+
+        <!-- Contenido Principal -->
+        <Grid Grid.Row="1" Margin="40">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Operaciones -->
+            <Border Grid.Row="0" Grid.Column="0" 
+                   Background="White" 
+                   CornerRadius="10" 
+                   Margin="10"
+                   Effect="{x:Null}">
+                <StackPanel Margin="20">
+                    <TextBlock Text="OPERACIONES" 
+                              FontSize="18" 
+                              FontWeight="Bold" 
+                              Foreground="#FF2E5BBA"
+                              HorizontalAlignment="Center"
+                              Margin="0,0,0,20"/>
+
+                    <Button x:Name="btnIngresos" 
+                           Content="📥 INGRESOS" 
+                           Height="50" 
+                           Margin="0,5"
+                           FontSize="14"
+                           Background="#FF27AE60"
+                           Foreground="White"
+                           BorderThickness="0"
+                           Click="btnIngresos_Click"
+                           Cursor="Hand"/>
+
+                    <Button x:Name="btnSalidas" 
+                           Content="📤 SALIDAS" 
+                           Height="50" 
+                           Margin="0,5"
+                           FontSize="14"
+                           Background="#FFE67E22"
+                           Foreground="White"
+                           BorderThickness="0"
+                           Click="btnSalidas_Click"
+                           Cursor="Hand"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Mantenimientos -->
+            <Border Grid.Row="0" Grid.Column="1" 
+                   Background="White" 
+                   CornerRadius="10" 
+                   Margin="10"
+                   Effect="{x:Null}">
+                <StackPanel Margin="20">
+                    <TextBlock Text="MANTENIMIENTOS" 
+                              FontSize="18" 
+                              FontWeight="Bold" 
+                              Foreground="#FF2E5BBA"
+                              HorizontalAlignment="Center"
+                              Margin="0,0,0,20"/>
+
+                    <Button x:Name="btnConductores" 
+                           Content="👨‍💼 CONDUCTORES" 
+                           Height="40" 
+                           Margin="0,3"
+                           FontSize="12"
+                           Background="#FF3498DB"
+                           Foreground="White"
+                           BorderThickness="0"
+                           Click="btnConductores_Click"
+                           Cursor="Hand"/>
+
+                    <Button x:Name="btnTransportistas" 
+                           Content="🏢 TRANSPORTISTAS" 
+                           Height="40" 
+                           Margin="0,3"
+                           FontSize="12"
+                           Background="#FF9B59B6"
+                           Foreground="White"
+                           BorderThickness="0"
+                           Click="btnTransportistas_Click"
+                           Cursor="Hand"/>
+
+                    <Button x:Name="btnCamiones" 
+                           Content="🚛 CAMIONES" 
+                           Height="40" 
+                           Margin="0,3"
+                           FontSize="12"
+                           Background="#FF34495E"
+                           Foreground="White"
+                           BorderThickness="0"
+                           Click="btnCamiones_Click"
+                           Cursor="Hand"/>
+
+                    <Button x:Name="btnProductos" 
+                           Content="📦 PRODUCTOS" 
+                           Height="40" 
+                           Margin="0,3"
+                           FontSize="12"
+                           Background="#FF16A085"
+                           Foreground="White"
+                           BorderThickness="0"
+                           Click="btnProductos_Click"
+                           Cursor="Hand"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Reportes -->
+            <Border Grid.Row="1" Grid.ColumnSpan="2" 
+                   Background="White" 
+                   CornerRadius="10" 
+                   Margin="10"
+                   Effect="{x:Null}">
+                <StackPanel Margin="20">
+                    <TextBlock Text="REPORTES" 
+                              FontSize="18" 
+                              FontWeight="Bold" 
+                              Foreground="#FF2E5BBA"
+                              HorizontalAlignment="Center"
+                              Margin="0,0,0,20"/>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Button x:Name="btnReporteCargas" 
+                               Content="📊 REPORTE DE CARGAS" 
+                               Height="50" 
+                               Width="200"
+                               Margin="10,0"
+                               FontSize="14"
+                               Background="#FFE74C3C"
+                               Foreground="White"
+                               BorderThickness="0"
+                               Click="btnReporteCargas_Click"
+                               Cursor="Hand"/>
+
+                        <Button x:Name="btnReporteIngresos" 
+                               Content="💰 REPORTE DE INGRESOS" 
+                               Height="50" 
+                               Width="200"
+                               Margin="10,0"
+                               FontSize="14"
+                               Background="#FF27AE60"
+                               Foreground="White"
+                               BorderThickness="0"
+                               Click="btnReporteIngresos_Click"
+                               Cursor="Hand"/>
+
+                        <Button x:Name="btnReporteSalidas" 
+                               Content="📤 REPORTE DE SALIDAS" 
+                               Height="50" 
+                               Width="200"
+                               Margin="10,0"
+                               FontSize="14"
+                               Background="#FFE67E22"
+                               Foreground="White"
+                               BorderThickness="0"
+                               Click="btnReporteSalidas_Click"
+                               Cursor="Hand"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
